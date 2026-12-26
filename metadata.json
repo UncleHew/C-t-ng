@@ -1,0 +1,6 @@
+{
+  "name": "Cờ Tướng",
+  "description": "Trò chơi Cờ Tướng cổ điển trên bàn gỗ cao cấp. Đấu với máy AI 3 cấp độ hoặc 2 người chơi cùng máy, tuân thủ đầy đủ luật chơi truyền thống.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
