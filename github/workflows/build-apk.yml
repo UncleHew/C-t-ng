@@ -1,6 +1,8 @@
 name: Build Android APK
 
 on:
+  push:
+    branches: [ main ]
   workflow_dispatch:
 
 jobs:
@@ -14,10 +16,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
 
       - name: Install dependencies
-        run: npm ci
+        run: npm install
 
       - name: Build web app
         run: npm run build
@@ -34,7 +35,7 @@ jobs:
       - name: Add and sync Capacitor Android
         run: |
           npm install @capacitor/core @capacitor/cli @capacitor/android
-          npx cap init "Co Tuong" "com.unclehew.cotuong" --web-dir=dist
+          npx cap init "Co Tuong" "com.unclehew.cotuong" --web-dir=dist --yes
           npx cap add android
           npx cap sync android
 
